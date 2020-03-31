@@ -1,5 +1,3 @@
-# API DOCS
-
 Unique Identifiers are GUIDs and will be generated server side on POST. Cosmos PartitionKey is set server side.
 
 ## Get Single Record
